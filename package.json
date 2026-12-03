@@ -1,0 +1,33 @@
+{
+  "name": "feishu-auth-rbac",
+  "version": "0.1.0",
+  "description": "Framework-agnostic Feishu H5 SSO, opaque sessions and RBAC for Node.js.",
+  "type": "module",
+  "private": true,
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=22"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./browser": "./src/browser/feishu-login.js",
+    "./memory": "./src/stores/memory.js",
+    "./sqlite": "./src/stores/sqlite.js"
+  },
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "test:watch": "node --test --watch"
+  },
+  "keywords": [
+    "feishu",
+    "lark",
+    "sso",
+    "rbac",
+    "auth",
+    "session"
+  ]
+}
