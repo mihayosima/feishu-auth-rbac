@@ -3,8 +3,8 @@
   "version": "0.1.0",
   "description": "Framework-agnostic Feishu H5 SSO, opaque sessions and RBAC for Node.js.",
   "type": "module",
-  "private": true,
-  "license": "UNLICENSED",
+  "private": false,
+  "license": "MIT",
   "repository": {
     "type": "git",
     "url": "https://github.com/mihayosima/feishu-auth-rbac.git"

@@ -277,4 +277,4 @@ KEPIN Table Builder. The module keeps the behavior that proved useful in product
 
 ## License
 
-Internal / UNLICENSED until a license is selected for distribution.
+MIT © 2026 Katte Rosen. See [LICENSE](./LICENSE).
