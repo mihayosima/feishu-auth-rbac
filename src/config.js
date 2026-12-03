@@ -50,8 +50,9 @@ export function normalizeConfig(input = {}) {
   const h5BaseUrl = String(input.h5BaseUrl ?? input.FEISHU_H5_URL ?? input.APP_ORIGIN ?? DEFAULTS.h5BaseUrl)
     .trim()
     .replace(/\/+$/, '');
+  const sessionTtlDays = input.sessionTtlDays ?? input.SESSION_TTL_DAYS;
   const sessionTtlMs = positiveNumber(
-    input.sessionTtlMs ?? (input.sessionTtlDays ? Number(input.sessionTtlDays) * DAY_MS : undefined),
+    input.sessionTtlMs ?? (sessionTtlDays ? Number(sessionTtlDays) * DAY_MS : undefined),
     DEFAULTS.sessionTtlMs
   );
 
